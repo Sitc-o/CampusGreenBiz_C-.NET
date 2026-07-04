@@ -1,0 +1,6 @@
+@CampusGreenBiz.WebAPI_HostAddress = http://localhost:5043
+
+GET {{CampusGreenBiz.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
